@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "files": [
+    {
+      "url": "https://github.com/saltymelle/bildwerk/releases/download/v0.4.0/Bildwerk-Setup-0.4.0.exe",
+      "sha512": "ZX+ysiJTGldyWjCVWQI/Nv4LIS+a+QzAVhGav0Vu85KNQTy/EKjAnHkCZYjL7GTFK3GSNvQSzfXgDsX/2tZqQQ==",
+      "size": 361555615
+    }
+  ],
+  "path": "https://github.com/saltymelle/bildwerk/releases/download/v0.4.0/Bildwerk-Setup-0.4.0.exe",
+  "sha512": "ZX+ysiJTGldyWjCVWQI/Nv4LIS+a+QzAVhGav0Vu85KNQTy/EKjAnHkCZYjL7GTFK3GSNvQSzfXgDsX/2tZqQQ==",
+  "releaseDate": "2026-12-27T03:48:57.138Z",
+  "releaseNotes": "Bildwerk kommt jetzt mit Installer: Es steht im Startmenü und öffnet PSD-Dateien per Doppelklick.\nGibt es eine neue Fassung, meldet sich Bildwerk und spielt sie auf Klick ein. Geladen wird nur, was sich geändert hat.\nWellen und Risskanten bleiben ganz, wenn ein Plakat in andere Formate kommt.",
+  "signature": "raJ/IIsqXkz6OP6RtkWPdmND6ZbSpcaKqspKR58PidaZFRJYD6YOjG7UusVTPBVvttWp70qXeAm0Q/WVH+3DCA=="
+}
